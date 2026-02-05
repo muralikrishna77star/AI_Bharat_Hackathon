@@ -1,0 +1,65 @@
+# Ignore Python environments
+venv/
+env/
+ENV/
+*.pyc
+__pycache__/
+*.egg-info/
+dist/
+build/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# IDE settings
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+temp/
+temp_cropped/
+*.tmp
+
+# Storage directories
+patents/
+storage/
+uploads/
+output/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# PDF and image outputs
+*.pdf
+*.jpg
+*.jpeg
+output_files/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# Poetry/Pipenv lock files
+poetry.lock
+.lock
